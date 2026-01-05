@@ -74,3 +74,7 @@ int main(void) {
     secp256k1_context_destroy(ctx);
     return 0;
 }
+int main(void) {
+    printf("Schnorr test program\n");
+    return 0;
+}
